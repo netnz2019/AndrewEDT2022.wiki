@@ -5,3 +5,6 @@ I have decided to make a program to take in profiles of Dairy farm cows. In the 
 
 ## Stakeholder:
 Dairy Farm Manager: Roel Ermio (Dad)
+
+## Stakeholder Requirements:
+It must display the information accurately, and is editable accordingly.
