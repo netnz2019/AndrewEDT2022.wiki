@@ -4,7 +4,7 @@
 Beginning to create a concept considering the layout of the program GUI and a flow diagram on how it is going function when the user is functioning it and starting up the wiki by finding a stakeholder to create a brief and finish the first 1/2 of the wiki.
 
 ### -17/06/22-
-Found 
+Met my stakeholder and had a meeting with them
 
 ## -Week 2-
 ### -21/06/22-
