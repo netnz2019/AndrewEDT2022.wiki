@@ -1,12 +1,14 @@
-# [Andrew's DT Project 2022]
+# -Andrew's DT Project 2022-
 
-## [Brief]
+## -Brief-
 I have decided to make a program to take in profiles of Dairy farm cows. In the program the information and data is allowed to be stored and edited according to each individual cows record accessible by farm staff. My stakeholder is my dad where he manages a farm and part of the job is having a record of the cows. This program I will develop will ensure an easier way of accessing data of the cows and managing/storing data, making it a whole lot easier than just using note books. The data management that I thought of that should be included breed of cow, animal No., Official ID, EID (Electronic Identification), Age, BW (breeding worth), PW (Production worth), LW (Link Worth), Dam Summary (Birth ID), Sire Summary, Milk Production, Reproduction Summary, Summary Graphs.
 
-## [Stakeholder]
+## -Stakeholder-
 Dairy Farm Manager
 
-## [Stakeholder Requirements]
+## -Stakeholder Requirements-
 It must display the information accurately, and is editable accordingly.
 
-## [Functionality]
+## Relevant Implications:
+###  -Functionality-
+The functionality of this program
