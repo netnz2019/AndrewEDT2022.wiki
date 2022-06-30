@@ -10,5 +10,10 @@ Dairy Farm Manager
 It must display the information accurately, and is editable accordingly.
 
 ## Relevant Implications:
-###  -Functionality-
+### -Functionality-
 The functionality of a program is how it behaves during execution and is often described by how a user interacts with it. It is very important that my program works correctly and accurately as the program will be working with exact cow records and finding total averages and displaying the data for the dairy farm.
+
+### -Usability-
+The usability of the program is very important as the stakeholder wants something that is easy to use and has an effortless procedure to get the results they want.
+
+### -Sustainability & Future Proofing-
