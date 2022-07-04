@@ -27,5 +27,5 @@ The sustainability and future proofing are the other
 
 ## Data Storage:
 
-## GUI Design Layout:
+## GUI Design Layout & Data Structuring :
 ### -One-
