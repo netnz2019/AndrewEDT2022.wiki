@@ -20,6 +20,7 @@ The usability of the program is very important as the stakeholder wants somethin
 The sustainability and future proofing are the other 
 
 ### -End User Considerations-
+The end user considerations just needs to cover the end users needs and wants. It is an important application in this project, as the program needs to be created for the benefits of the stakeholder.
 
 ## Data Input:
 
