@@ -29,4 +29,4 @@ The end user considerations just needs to cover the end users needs and wants. I
 ## Data Storage:
 
 ## GUI Design Layout & Data Structuring :
-### -One-
+<img width="175" alt="Screen Shot 2022-08-08 at 12 35 07 PM" src="https://user-images.githubusercontent.com/106039812/183318279-46fd318d-2eed-4615-a6ce-54dbc15cc29f.png">
