@@ -30,3 +30,12 @@ The end user considerations just needs to cover the end users needs and wants. I
 
 ## GUI Design Layout & Data Structuring :
 <img width="175" alt="Screen Shot 2022-08-08 at 12 35 07 PM" src="https://user-images.githubusercontent.com/106039812/183318279-46fd318d-2eed-4615-a6ce-54dbc15cc29f.png">
+
+<img width="174" alt="Screen Shot 2022-08-08 at 12 35 37 PM" src="https://user-images.githubusercontent.com/106039812/183318326-3d40f9fc-f6eb-4874-8203-4bbb9fea0ae0.png">
+
+<img width="174" alt="Screen Shot 2022-08-08 at 12 35 46 PM" src="https://user-images.githubusercontent.com/106039812/183318351-eddb3bd8-cc5c-4745-bf94-3f26af620738.png">
+
+<img width="175" alt="Screen Shot 2022-08-08 at 12 35 57 PM" src="https://user-images.githubusercontent.com/106039812/183318376-4c699dd0-1b58-4b99-801b-49471d62b75c.png">
+
+<img width="174" alt="Screen Shot 2022-08-08 at 12 36 08 PM" src="https://user-images.githubusercontent.com/106039812/183318395-46e6b15e-84eb-4810-9652-5ddc83627c8f.png">
+
