@@ -23,6 +23,7 @@ The sustainability and future proofing are the other
 The end user considerations just needs to cover the end users needs and wants. It is an important application in this project, as the program needs to be created for the benefits of the stakeholder.
 
 ## Data Input:
+The data input will be the cows general info being put on a k
 
 ## Data Output:
 
