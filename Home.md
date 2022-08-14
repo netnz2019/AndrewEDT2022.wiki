@@ -23,11 +23,13 @@ The sustainability and future proofing are the other
 The end user considerations just needs to cover the end users needs and wants. It is an important application in this project, as the program needs to be created for the benefits of the stakeholder.
 
 ## Data Input:
-The data input will be the cows general info being put on a k
+The data input will be the cows general info like the cow's; breeding worth (BW), animal no., link worth (LW), and more.
 
 ## Data Output:
+The data output will be displaying the cow info from the text files in rows. It will be from the data input being showed from the data input toward the output using tables.
 
 ## Data Storage:
+Will most likely be kept on a text file that is editable (working out just now and deciding). 
 
 ## GUI Design Layout & Data Structuring :
 <img width="175" alt="Screen Shot 2022-08-08 at 12 35 07 PM" src="https://user-images.githubusercontent.com/106039812/183318279-46fd318d-2eed-4615-a6ce-54dbc15cc29f.png">
