@@ -32,6 +32,7 @@ The data output will be displaying the cow info from the text files in rows. It 
 Will most likely be kept on a text file that is editable (working out just now and deciding). 
 
 ## GUI Design Layout & Data Structuring :
+### -GUI Design-
 <img width="175" alt="Screen Shot 2022-08-08 at 12 35 07 PM" src="https://user-images.githubusercontent.com/106039812/183318279-46fd318d-2eed-4615-a6ce-54dbc15cc29f.png">
 
 <img width="174" alt="Screen Shot 2022-08-08 at 12 35 37 PM" src="https://user-images.githubusercontent.com/106039812/183318326-3d40f9fc-f6eb-4874-8203-4bbb9fea0ae0.png">
