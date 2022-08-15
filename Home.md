@@ -42,3 +42,9 @@ Will most likely be kept on a text file that is editable (working out just now a
 
 <img width="174" alt="Screen Shot 2022-08-08 at 12 36 08 PM" src="https://user-images.githubusercontent.com/106039812/183318395-46e6b15e-84eb-4810-9652-5ddc83627c8f.png">
 
+## Data Structure:
+The designs below shows the structure of how the program is going to move throughout the program and how it is going to be stored. 
+
+### -Adding Data-
+### -Viewing Data-
+
