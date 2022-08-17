@@ -6,6 +6,7 @@ Beginning to create a concept considering the layout of the program GUI and a fl
 
 ### -17/06/22-
 Met my stakeholder and had a meeting with them discussing what was required in the program that would be useful, not to use, the running use of the program, and what the program was going to look like as a GUI layout.
+### Kanban Section Snapshot
 ![image](https://user-images.githubusercontent.com/106039812/185071111-8f0d6c5c-0e9a-48ab-8c9d-ac4e8117b338.png)
 
 ## Week 2:
