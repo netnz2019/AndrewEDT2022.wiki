@@ -15,3 +15,5 @@ Kanban Section Snapshot
 
 ## Week 2:
 -21/06/22-
+
+Just starting to design on what the GUI is going to look like. It is just a rough idea of what the layout is going to be like in the actual program and it could get slightly tweaked in design if stakeholder does not like some areas or if there is a problem in systematic use in the code. I will need to have a meeting with the stakeholder to discuss this.
