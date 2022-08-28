@@ -2,8 +2,9 @@
 ## Week 1:
 -16/06/22-
 
-Beginning to create a concept considering the layout of the program GUI and a flow diagram on how it is going function when the user is functioning it and starting up the wiki by finding a stakeholder to create a brief and finish the first 1/2 of the wiki.
+I have decided to make a project program where a dairy farm can keep a record of their cows information and can be edited by the staff for their field of application so 
 
+Beginning to create a concept considering the layout of the program GUI and a flow diagram on how it is going function when the user is functioning it and starting up the wiki by finding a stakeholder to create a brief and finish the first 1/2 of the wiki.
 
 -17/06/22-
 
@@ -25,4 +26,11 @@ Did a brief meeting with the stakeholder on the GUI design to confirm if the bri
 ![image](https://user-images.githubusercontent.com/106039812/185530882-893e7d75-ef24-4c19-b29b-f85434c4242b.png)
 
 ## Week 3:
+-01/07/22-
+
+Starting to make the GUI outline on netbeans and learning how netbeans operate as I have never used it before. And I am just getting the basic functions and necessary features for the program to work but I will not start the coding of the functionalities yet as I need to get the GUI design done.
+
+-04/07/22-
+
+
 
