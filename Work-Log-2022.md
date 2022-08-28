@@ -20,7 +20,9 @@ Just starting to design on what the GUI is going to look like. It is just a roug
 
 -22/06/22-
 
-Held a meeting with the stakeholder 
+Did a brief meeting with the stakeholder on the GUI design to confirm if the brief design is acceptable. And it is accepted by the stakeholder but if some of the functions do not work it can be slightly altered to make different sections work, that is what also was discussed in the meeting.
 
 ![image](https://user-images.githubusercontent.com/106039812/185530882-893e7d75-ef24-4c19-b29b-f85434c4242b.png)
+
+## Week 3:
 
