@@ -34,3 +34,9 @@ Starting to make the GUI outline on netbeans and learning how netbeans operate a
 
 
 
+## Week 4:
+
+## Week 5:
+
+
+
