@@ -31,10 +31,12 @@ Did a brief meeting with the stakeholder on the GUI design to confirm if the bri
 Starting to make the GUI outline on netbeans and learning how netbeans operate as I have never used it before. And I am just getting the basic functions and necessary features for the program to work but I will not start the coding of the functionalities yet as I need to get the GUI design done.
 
 -04/07/22-
-
+Finished making the GUI design for the program and now just began to do some of the coding on the functions of the program. I have also thanked about adding some extra bits and areas for the better functionality of the program etc. A logo, custom search bar, quit button function, and an editor for the data.
 
 
 ## Week 4:
+-11/07/22- 
+Finally figured out how to make an exit code to totally quit the program with a button and I am mainly also focusing on how to swap to different panels with the use of buttons. With the use of JPanels, card layout, and buttons the function of swapping panels back and forwards was finally functioning 
 
 ## Week 5:
 
