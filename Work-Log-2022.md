@@ -1,7 +1,6 @@
 # Andrew's DT Project 2022 Work Log:
 ## Week 1:
 -16/06/22-
-
 I have decided to make a project program where a dairy farm can keep a record of their cows information and can be edited by the staff for their field of application so 
 
 Beginning to create a concept considering the layout of the program GUI and a flow diagram on how it is going function when the user is functioning it and starting up the wiki by finding a stakeholder to create a brief and finish the first 1/2 of the wiki.
@@ -36,9 +35,19 @@ Finished making the GUI design for the program and now just began to do some of 
 
 ## Week 4:
 -11/07/22- 
-Finally figured out how to make an exit code to totally quit the program with a button and I am mainly also focusing on how to swap to different panels with the use of buttons. With the use of JPanels, card layout, and buttons the function of swapping panels back and forwards was finally functioning 
+Finally figured out how to make an exit code to totally quit the program with a button and now I am mainly focusing on how to swap to different panels with the use of buttons. With the use of JPanels, card layout, and buttons the function of swapping panels back and forth successfully without any issues
+
+-15/07/22-
+Coding onwards with the button functions to swap panels back and forth I have finally finished this function 
 
 ## Week 5:
 
+## Week 6:
+
+## Week 7:
+-13/09/22-
+Today I have been trying to figure out a way to edit the data in the text file by trying to save import data and overwrite the data that is already written in the txt file. With this problem I also need to add an integer area to do to complete this task.
+
+I will also try and do a small addition to the program by adding a title to the header as it looks odd just plain on the top near the exit button.
 
 
