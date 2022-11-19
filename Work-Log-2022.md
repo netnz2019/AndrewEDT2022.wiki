@@ -1,5 +1,6 @@
 # Andrew's DT Project 2022 Work Log:
 ## Week 1:
+
 -16/06/22-
 
 I have decided to make a project program where a dairy farm can keep a record of their cows information and can be edited by the staff for their field of application so 
@@ -42,9 +43,18 @@ Finally figured out how to make an exit code to totally quit the program with a 
 
 -15/07/22-
 
-Coding onwards with the button functions to swap panels back and forth I have finally finished this function 
+Coding onwards with the button functions to swap panels back and forth I have finally finished this function. This function is very important to move to other pages on the program and moving past this major function I can finally design the other components needed in the program.
+
+-17/07/22-
+
+For an extra on the page title I have made a logo title on a logo creator in google.
 
 ## Week 5:
+
+-27/07/22-
+Having to change some of the layouts on the GUI and did a meeting with the stakeholder about this because recording process is too complicated and will require a lot of work if not resolved. It will result in function error due to the code not going well with the system I have decided to do. And both the recording on the CSV file (import and export of data) does not work.
+
+With the also the GUI layout the system layout did not also work 
 
 ## Week 6:
 
