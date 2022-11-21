@@ -27,6 +27,7 @@ Did a brief meeting with the stakeholder on the GUI design to confirm if the bri
 ![image](https://user-images.githubusercontent.com/106039812/185530882-893e7d75-ef24-4c19-b29b-f85434c4242b.png)
 
 ## Week 3:
+
 -01/07/22-
 
 Starting to make the GUI outline on netbeans and learning how netbeans operate as I have never used it before. And I am just getting the basic functions and necessary features for the program to work but I will not start the coding of the functionalities yet as I need to get the GUI design done.
@@ -37,6 +38,7 @@ Finished making the GUI design for the program and now just began to do some of 
 
 
 ## Week 4:
+
 -11/07/22- 
 
 Finally figured out how to make an exit code to totally quit the program with a button and now I am mainly focusing on how to swap to different panels with the use of buttons. With the use of JPanels, card layout, and buttons the function of swapping panels back and forth successfully without any issues
@@ -52,13 +54,21 @@ For an extra on the page title I have made a logo title on a logo creator in goo
 ## Week 5:
 
 -27/07/22-
+
 Having to change some of the layouts on the GUI and did a meeting with the stakeholder about this because recording process is too complicated and will require a lot of work if not resolved. It will result in function error due to the code not going well with the system I have decided to do. And both the recording on the CSV file (import and export of data) does not work.
 
-With the also the GUI layout the system layout did not also work 
+With the GUI layout the I have changed the layout a little bit which has put some of the code to error which required a bit of fixing to get the new functions working on the refined GUI layout.
+
+-30/07/22-
+
+With the now the refined GUI layout now in perfect working order, it was time to put the logo I have created onto the program startup menu so the program has a title and designated logo for the aesthetics.   
+
+![image](https://user-images.githubusercontent.com/106039812/202971093-1bff6e83-7df2-471f-993d-db2f4e4599fa.png)
 
 ## Week 6:
 
 ## Week 7:
+
 -13/09/22-
 
 Today I have been trying to figure out a way to edit the data in the text file by trying to save import data and overwrite the data that is already written in the txt file. With this problem I also need to add an integer area to do to complete this task.
