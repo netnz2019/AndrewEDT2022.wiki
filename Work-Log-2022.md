@@ -67,6 +67,8 @@ With the now the refined GUI layout now in perfect working order, it was time to
 
 ## Week 6:
 
+N/A
+
 ## Week 7:
 
 -13/09/22-
@@ -78,3 +80,26 @@ I will also try and do a small addition to the program by adding a title to the 
 -14/09/22-
 
 Doing some more research on how to save the data and overwrite the current data on the text file and then export the new data and display it on the Jtable I have made on the program.
+
+## Week 8:
+
+N/A
+(importing and exporting data onto a CSV file with the display of the data.)
+
+## Week 9:
+
+-24/10/22-
+
+Finally got the importing and exporting of the data on a CSV file finally working which includes the display of the data on the jTable. It has taken me a while testing various codes and methods on my actual program, but I have finally got one that works.
+
+![image](https://user-images.githubusercontent.com/106039812/202975954-877f1854-5113-4ca8-8119-ed94e2753e30.png) 
+![image](https://user-images.githubusercontent.com/106039812/202976177-e73d3fc0-6f1d-4a6a-9a13-6cf124584831.png)
+![image](https://user-images.githubusercontent.com/106039812/202976538-feb85c1b-602e-4c1e-b5b2-9062b45af545.png)
+![image](https://user-images.githubusercontent.com/106039812/202976572-727ff051-6ede-4497-8473-7935da25dee8.png)
+
+## Week 10
+
+-1/11/22-
+
+Data overwriting was not working perfectly so I had to change the code for editing and viewing of the data slightly to make it function properly for the new exporting and importing of data from the CSV file. This occurred because I had too many button functions that it would turn confusing. So fix it the overwriting data function works on one button which shows the data to display.
+
